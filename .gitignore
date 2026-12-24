@@ -1,0 +1,3 @@
+# Private progress, including SQLite journals and backups
+/.practice/
+__pycache__/
